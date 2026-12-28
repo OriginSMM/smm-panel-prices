@@ -1,0 +1,19 @@
+# saves the public daily price list of originsmm.com, so the history grows by itself
+name: daily prices
+on:
+  schedule: [{ cron: "41 5 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -fsS --retry 3 https://originsmm.com/smm-panel-price-index.csv -o latest.csv
+          test "$(wc -l < latest.csv)" -gt 40 # a broken answer fails here and changes nothing
+          day=$(sed -n 2p latest.csv | cut -d, -f1)
+          mkdir -p daily && cp latest.csv "daily/$day.csv"
+          git config user.name OriginSMM && git config user.email support@originsmm.com
+          git add latest.csv daily
+          git diff --cached --quiet || { git commit -m "Prices of $day" && git push; }

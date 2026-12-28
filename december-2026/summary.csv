@@ -1,0 +1,18 @@
+date,measure,value
+2026-12-28,services priced per 1000 units,84970
+2026-12-28,"services with a refill button, percent",14.2
+2026-12-28,"services that accept a cancel request, percent",49.6
+2026-12-28,names that promise a refill,15826
+2026-12-28,"of those, without a refill button, percent",78
+2026-12-28,"non drop services that mention no refill, percent",24.2
+2026-12-28,"median minimum order, units",20
+2026-12-28,"median cost of the smallest order, USD",0.125
+2026-12-28,"services testable for under 1 USD, percent",77.5
+2026-12-28,"median price per 1000, USD",3.4
+2026-12-28,"services under 1 USD per 1000, percent",24.2
+2026-12-28,"services over 100 USD per 1000, percent",5.8
+2026-12-28,"services with the same name in another supplier's list, percent",45.5
+2026-12-28,"shared names that cost the same in every list, percent",2.4
+2026-12-28,"median gap between the cheapest and the dearest list for one name, percent",17
+2026-12-28,"shared names where the dearest list charges more than double, percent",7.7
+2026-12-28,"services called exclusive or own in the name, percent",0.3
