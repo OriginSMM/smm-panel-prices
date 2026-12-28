@@ -12,8 +12,10 @@ jobs:
       - run: |
           curl -fsS --retry 3 https://originsmm.com/smm-panel-price-index.csv -o latest.csv
           test "$(wc -l < latest.csv)" -gt 40 # a broken answer fails here and changes nothing
+          curl -fsS --retry 3 https://originsmm.com/smm-panel-prices-by-country.csv -o by-country.csv
+          test "$(wc -l < by-country.csv)" -gt 60
           day=$(sed -n 2p latest.csv | cut -d, -f1)
-          mkdir -p daily && cp latest.csv "daily/$day.csv"
+          mkdir -p daily && cp latest.csv "daily/$day.csv" && cp by-country.csv "daily/$day-by-country.csv"
           git config user.name OriginSMM && git config user.email support@originsmm.com
-          git add latest.csv daily
+          git add latest.csv by-country.csv daily
           git diff --cached --quiet || { git commit -m "Prices of $day" && git push; }

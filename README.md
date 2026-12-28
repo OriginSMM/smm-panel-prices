@@ -3,6 +3,7 @@
 What does an SMM panel charge for 1,000 Instagram followers, TikTok views or Telegram members? This repository holds the numbers as plain CSV files.
 
 - **[`latest.csv`](latest.csv)**: lowest and median price per 1,000 for every service type, saved once a day. Older days are in [`daily/`](daily).
+- **[`by-country.csv`](by-country.csv)**: median price per 1,000 for followers, likes, views, members and traffic by country, saved once a day.
 - **[`december-2026/`](december-2026)**: a study of 84,970 services from more than 20 suppliers.
 
 Source: the public catalog of [OriginSMM](https://originsmm.com), a panel that sells the services of these suppliers. We publish our own selling prices.
@@ -38,14 +39,32 @@ Source: the public catalog of [OriginSMM](https://originsmm.com), a panel that s
 | [Facebook Live Viewers](https://originsmm.com/c/facebook-live-viewers) | 1,242 | $0.15 | $17.02 | $52.37 | $0.23 |
 | [TikTok Live Viewers](https://originsmm.com/c/tiktok-live-viewers) | 890 | $0.79 | $30.37 | $213.31 | $1.24 |
 | [YouTube Shares](https://originsmm.com/c/youtube-shares) | 885 | $0.25 | $4.04 | $5.54 | $0.23 |
-| [X (Twitter) Followers](https://originsmm.com/c/x-(twitter)-followers) | 813 | $0.0186 | $20.28 | $93.75 | $0.47 |
-| [X (Twitter) Views](https://originsmm.com/c/x-(twitter)-views) | 802 | $0.0075 | $0.0500 | $1.16 | $0.0047 |
+| [X (Twitter) Followers](https://originsmm.com/c/twitter-x-followers) | 813 | $0.0186 | $20.28 | $93.75 | $0.47 |
+| [X (Twitter) Views](https://originsmm.com/c/twitter-x-views) | 802 | $0.0075 | $0.0500 | $1.16 | $0.0047 |
 | [YouTube Subscribers](https://originsmm.com/c/youtube-subscribers) | 697 | $0.0112 | $63.27 | $150.62 | $2.87 |
 | [Facebook Views](https://originsmm.com/c/facebook-views) | 685 | $0.0138 | $0.47 | $5.81 | $0.0763 |
 | [TikTok Comments](https://originsmm.com/c/tiktok-comments) | 675 | $0.0030 | $14.68 | $102.38 | $0.20 |
 | [Twitch Live Viewers](https://originsmm.com/c/twitch-live-viewers) | 621 | $0.48 | $26.87 | $344.97 | $0.14 |
 
 All 67 types are in [`prices_by_service.csv`](december-2026/prices_by_service.csv). Today's prices are on the [SMM panel price index](https://originsmm.com/smm-panel-price-index).
+
+## The same 1,000 units by country
+
+Median selling price per 1,000 on 2026-12-28. The country is what the supplier writes in the service name, nobody checks each account.
+
+| Country named in the service | Instagram followers | Instagram likes | YouTube views | Website traffic |
+|---|---|---|---|---|
+| No country named | $7.47 | $0.93 | $2.95 | $0.69 |
+| India | $7.70 | $0.83 | $4.39 | $1.10 |
+| Pakistan | $7.87 | $1.83 | $10.73 | $1.34 |
+| Brazil | $13.28 | $1.96 | $10.72 | $1.07 |
+| USA | $26.40 | $6.75 | $3.73 | $0.99 |
+| Italy | $60.39 | $15.85 | $10.77 | $1.46 |
+| Korea | $111.66 | $32.70 | $6.13 | $1.31 |
+| Germany | $112.85 | $63.91 | $10.90 | $1.32 |
+| Japan | $134.40 | $77.76 | $6.14 | $1.35 |
+
+All countries with at least 10 services per type are in [`by-country.csv`](by-country.csv) and on [SMM panel prices by country](https://originsmm.com/smm-panel-prices-by-country).
 
 ## The cheapest tenth against all options
 
