@@ -6,6 +6,7 @@ abstract: Daily lowest and median price per 1,000 units for 67 types of social m
 authors:
   - name: OriginSMM
     website: https://originsmm.com
+doi: 10.5281/zenodo.25707949
 license: CC-BY-4.0
 version: 2026.12.28
 date-released: 2026-12-28

@@ -97,10 +97,10 @@ In Claude Code: `claude mcp add --transport http smm-panel-prices https://origin
 - A catalog shows what is offered. It says nothing about how much is sold or whether the units are genuine.
 - YouTube, TikTok, Instagram, Facebook, X, Spotify, Twitch, Discord and SoundCloud forbid bought engagement and can remove it. This data describes the market and does not recommend buying.
 
-More tables and explanations: [SMM panel statistics](https://originsmm.com/guides/smm-panel-statistics). The same study is on [Hugging Face](https://huggingface.co/datasets/originsmm/smm-panel-prices) and [Kaggle](https://www.kaggle.com/datasets/azetlabs/smm-panel-prices).
+More tables and explanations: [SMM panel statistics](https://originsmm.com/guides/smm-panel-statistics). The same study is on [Hugging Face](https://huggingface.co/datasets/originsmm/smm-panel-prices) and [Kaggle](https://www.kaggle.com/datasets/azetlabs/smm-panel-prices), with a [notebook that draws the charts](https://www.kaggle.com/code/azetlabs/smm-panel-prices-what-84970-services-show).
 
 ## License and citation
 
 [CC BY 4.0](LICENSE). Use it for anything, also commercially, and name the source:
 
-> OriginSMM (2026). SMM panel prices. https://github.com/OriginSMM/smm-panel-prices
+> OriginSMM (2026). SMM panel prices and refill promises, December 2026 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25707949
