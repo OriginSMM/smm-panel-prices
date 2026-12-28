@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.OriginSMM/smm-panel-prices",
   "title": "SMM panel prices",
-  "description": "Daily SMM panel prices per 1,000 for 67 service types: lowest, median and with refill",
-  "version": "1.0.0",
+  "description": "Daily SMM panel prices per 1,000 by service type and country: lowest, median and with refill",
+  "version": "1.1.0",
   "websiteUrl": "https://originsmm.com/smm-panel-price-index",
   "repository": {
     "url": "https://github.com/OriginSMM/smm-panel-prices",
