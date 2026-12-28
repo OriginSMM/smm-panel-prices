@@ -79,6 +79,16 @@ prices = pd.read_csv("https://raw.githubusercontent.com/OriginSMM/smm-panel-pric
 print(prices.sort_values("median_usd_per_1000").head(10))
 ```
 
+## Ask an AI assistant
+
+The same daily prices are available as an MCP server, so that Claude, Cursor and other assistants can look them up. It only reads, is free and needs no account.
+
+```
+https://originsmm.com/mcp
+```
+
+In Claude Code: `claude mcp add --transport http smm-panel-prices https://originsmm.com/mcp`
+
 ## Method and limits
 
 - Included: active services priced per 1,000 units. Packages and custom comments are left out, and so are types with fewer than 10 options.

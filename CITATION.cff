@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Please cite this dataset as below.
+type: dataset
+title: SMM panel prices
+abstract: Daily lowest and median price per 1,000 units for 67 types of social media marketing (SMM) panel services on one panel, and a December 2026 study of 84,970 services from more than 20 suppliers.
+authors:
+  - name: OriginSMM
+    website: https://originsmm.com
+license: CC-BY-4.0
+version: 2026.12.28
+date-released: 2026-12-28
+url: https://originsmm.com/smm-panel-price-index
+repository-code: https://github.com/OriginSMM/smm-panel-prices
+keywords: [social media marketing, SMM panel, prices, fake engagement, Instagram, TikTok, YouTube, Telegram]
