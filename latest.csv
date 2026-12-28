@@ -2,7 +2,7 @@ date,service,options,lowest_usd_per_1000,median_usd_per_1000,lowest_with_refill_
 2026-12-28,Discord Members,64,0.2730,9.8817,,https://originsmm.com/c/discord-members
 2026-12-28,Facebook Comments,563,1.2744,42.5618,93.4412,https://originsmm.com/c/facebook-comments
 2026-12-28,Facebook Followers,2484,0.1400,0.8658,0.2204,https://originsmm.com/c/facebook-followers
-2026-12-28,Facebook Likes,1970,0.0805,3.0288,0.2070,https://originsmm.com/c/facebook-likes
+2026-12-28,Facebook Likes,1970,0.0805,3.0323,0.2070,https://originsmm.com/c/facebook-likes
 2026-12-28,Facebook Live Viewers,1242,0.1540,16.9258,,https://originsmm.com/c/facebook-live-viewers
 2026-12-28,Facebook Members,465,0.3571,1.7868,0.3958,https://originsmm.com/c/facebook-members
 2026-12-28,Facebook Plays,17,0.1888,0.3053,,https://originsmm.com/c/facebook-plays
@@ -10,7 +10,7 @@ date,service,options,lowest_usd_per_1000,median_usd_per_1000,lowest_with_refill_
 2026-12-28,Facebook Traffic,186,0.2820,1.0956,,https://originsmm.com/c/facebook-traffic
 2026-12-28,Facebook Views,684,0.0136,0.4616,0.0520,https://originsmm.com/c/facebook-views
 2026-12-28,Instagram Comments,1385,0.2519,28.2141,1.7476,https://originsmm.com/c/instagram-comments
-2026-12-28,Instagram Followers,7459,0.4359,8.9741,0.8692,https://originsmm.com/c/instagram-followers
+2026-12-28,Instagram Followers,7456,0.4359,8.9711,0.8692,https://originsmm.com/c/instagram-followers
 2026-12-28,Instagram Likes,5783,0.0031,1.3415,0.0312,https://originsmm.com/c/instagram-likes
 2026-12-28,Instagram Live Viewers,69,0.5701,75.6986,,https://originsmm.com/c/instagram-live-viewers
 2026-12-28,Instagram Members,138,1.4545,1.8571,2.7290,https://originsmm.com/c/instagram-members
@@ -40,7 +40,7 @@ date,service,options,lowest_usd_per_1000,median_usd_per_1000,lowest_with_refill_
 2026-12-28,Threads Likes,45,1.3664,11.0169,1.6558,https://originsmm.com/c/threads-likes
 2026-12-28,Threads Shares,17,5.7854,15.1968,9.2029,https://originsmm.com/c/threads-shares
 2026-12-28,TikTok Comments,673,0.0032,14.4837,5.5008,https://originsmm.com/c/tiktok-comments
-2026-12-28,TikTok Followers,4820,0.6762,6.8612,0.7163,https://originsmm.com/c/tiktok-followers
+2026-12-28,TikTok Followers,4817,0.6762,6.8607,0.7163,https://originsmm.com/c/tiktok-followers
 2026-12-28,TikTok Likes,3608,0.0253,1.7075,0.0321,https://originsmm.com/c/tiktok-likes
 2026-12-28,TikTok Live Viewers,890,0.8038,30.2592,,https://originsmm.com/c/tiktok-live-viewers
 2026-12-28,TikTok Saves,266,0.0031,0.1670,0.0126,https://originsmm.com/c/tiktok-saves
@@ -52,15 +52,15 @@ date,service,options,lowest_usd_per_1000,median_usd_per_1000,lowest_with_refill_
 2026-12-28,Twitch Traffic,121,0.1841,1.3314,,https://originsmm.com/c/twitch-traffic
 2026-12-28,Twitch Views,137,0.0268,7.2874,0.0268,https://originsmm.com/c/twitch-views
 2026-12-28,Twitter X Comments,237,4.7271,107.7892,,https://originsmm.com/c/twitter-x-comments
-2026-12-28,Twitter X Followers,813,0.0187,20.3204,1.3451,https://originsmm.com/c/twitter-x-followers
-2026-12-28,Twitter X Likes,447,0.3064,8.4345,1.2485,https://originsmm.com/c/twitter-x-likes
+2026-12-28,Twitter X Followers,811,0.0187,20.3445,1.3451,https://originsmm.com/c/twitter-x-followers
+2026-12-28,Twitter X Likes,447,0.3064,8.5001,1.2485,https://originsmm.com/c/twitter-x-likes
 2026-12-28,Twitter X Live Viewers,25,3.0734,32.9275,,https://originsmm.com/c/twitter-x-live-viewers
 2026-12-28,Twitter X Shares,58,0.2950,2.9809,,https://originsmm.com/c/twitter-x-shares
 2026-12-28,Twitter X Traffic,196,0.0031,1.0874,0.0153,https://originsmm.com/c/twitter-x-traffic
-2026-12-28,Twitter X Views,799,0.0078,0.0493,0.0078,https://originsmm.com/c/twitter-x-views
-2026-12-28,Website Traffic,4217,0.0302,1.3361,,https://originsmm.com/c/website-traffic
+2026-12-28,Twitter X Views,791,0.0078,0.0485,0.0078,https://originsmm.com/c/twitter-x-views
+2026-12-28,Website Traffic,4209,0.0302,1.3361,,https://originsmm.com/c/website-traffic
 2026-12-28,YouTube Comments,398,0.6773,24.8087,3.9566,https://originsmm.com/c/youtube-comments
-2026-12-28,YouTube Likes,1757,0.1713,3.2449,0.2168,https://originsmm.com/c/youtube-likes
+2026-12-28,YouTube Likes,1754,0.1713,3.2488,0.2168,https://originsmm.com/c/youtube-likes
 2026-12-28,YouTube Live Viewers,1575,0.1027,6.0329,3.5678,https://originsmm.com/c/youtube-live-viewers
 2026-12-28,YouTube Shares,885,0.2491,4.0462,2.7151,https://originsmm.com/c/youtube-shares
 2026-12-28,YouTube Subscribers,690,0.0111,63.7484,6.6860,https://originsmm.com/c/youtube-subscribers
