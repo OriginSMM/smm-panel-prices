@@ -108,6 +108,14 @@ https://originsmm.com/mcp
 
 In Claude Code: `claude mcp add --transport http smm-panel-prices https://originsmm.com/mcp`
 
+Tools: `smm_panel_prices` for prices by service type and country, `smm_panel_guides` for answers about refills, delivery times, order status and safety.
+
+Single services with their IDs can be read from the panel API without an account. The public key returns the 20 cheapest services of every category and can do nothing else:
+
+```bash
+curl -d "key=00000000000000000000000000000000&action=services" https://originsmm.com/api/v2
+```
+
 ## Method and limits
 
 - Included: active services priced per 1,000 units. Packages and custom comments are left out, and so are types with fewer than 10 options.
